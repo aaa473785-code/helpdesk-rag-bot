@@ -11,7 +11,7 @@ import anthropic
 
 
 class RAGEngine:
-    def __init__(self, api_key: str, model_name: str = "claude-haiku-4-5-20251001"):
+    def __init__(self, api_key: str, model_name: str = "claude-haiku-4-5"):
         """RAGエンジンの初期化"""
         self.client = anthropic.Anthropic(api_key=api_key)
         self.model_name = model_name
